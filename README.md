@@ -100,11 +100,42 @@
 </div>
 <br>
 
-<!-- 0.1º Site Dra. Jenifer Rodrigues | Biomédica Esteta -->
+<!-- 0.1º Site Ricardo Peticov | Arquiteto e Urbanista -->
+<table id="site__ricardoPeticov" width="100%">
+  <tr>
+    <td bgcolor="#161B22">
+      <a rel="external" href="https://ricardopeticov.com.br" target="_blank">
+        <img align="center" alt="projeto-ricardo-peticov" width="100%" src="https://mgslzitzfzgtwevgwjfj.supabase.co/storage/v1/object/public/assets/images/projects/ricardo-peticov/capa-ricardo-peticov.webp" target="_blank" rel="external">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#282A36">
+      <br>
+      <h5>Projeto | Ricardo Peticov | Arquiteto e Urbanista</h5>
+      <p>Landing page institucional do arquiteto e urbanista Ricardo Peticov, com apresentação de serviços de arquitetura residencial e comercial, interiores, projetos elétrico e hidráulico, PPCI e regularização de AVCB, além de agendamento direto pelo WhatsApp, pré-avaliação de projeto e aviso de cookies em conformidade com a LGPD.</p>
+      <h5>Tecnologias utilizadas neste projeto:</h5>
+      <p id="badge__linguagens">
+        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+      </p>
+      <br>
+      <p>
+        <a rel="external" href="https://ricardopeticov.com.br" target="_blank" style="text-decoration:none">
+          <strong>🚀 Ver projeto ao vivo</strong>
+        </a>
+      </p>
+      <br>
+    </td>
+  </tr>
+</table>
+
+<!-- 0.2º Site Dra. Jenifer Rodrigues | Biomédica Esteta -->
 <table id="site__jeniferRodrigues" width="100%">
   <tr>
     <td bgcolor="#161B22">
-      <a rel="external" href="https://drajeniferrodrigues.vercel.app" target="_blank">
+      <a rel="external" href="https://drajeniferrodrigues.com.br" target="_blank">
         <img align="center" alt="projeto-dra-jenifer-rodrigues" width="100%" src="https://mgslzitzfzgtwevgwjfj.supabase.co/storage/v1/object/public/assets/images/projects/site-biomedica/capa-dra-jenifer-rodrigues2.webp" target="_blank" rel="external">
       </a>
     </td>
@@ -122,7 +153,7 @@
       </p>
       <br>
       <p>
-        <a rel="external" href="https://drajeniferrodrigues.vercel.app" target="_blank" style="text-decoration:none">
+        <a rel="external" href="https://drajeniferrodrigues.com.br" target="_blank" style="text-decoration:none">
           <strong>🚀 Ver projeto ao vivo</strong>
         </a>
       </p>
@@ -131,7 +162,7 @@
   </tr>
 </table>
 
-<!-- 0.2º Site Dra. Juliana Lima -->
+<!-- 0.3º Site Dra. Juliana Lima -->
 <table id="site__julianaLima" width="100%">
   <tr>
     <td bgcolor="#161B22">
@@ -162,7 +193,7 @@
   </tr>
 </table>
 
-<!-- 0.3º Site Psi. Dra. Helena Martins -->
+<!-- 0.4º Site Psi. Dra. Helena Martins -->
 <table id="site__helenaMartins" width="100%">
   <tr>
     <td bgcolor="#161B22">
